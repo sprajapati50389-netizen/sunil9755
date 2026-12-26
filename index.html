@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mr. Sunil Prajapati | Online Work Mentor</title>
+<meta name="description" content="Learn Online Digital Skills and earn ₹20,000 – ₹25,000 every month. Online work for Housewives, Job Persons and Students with Mr. Sunil Prajapati.">
+<meta name="theme-color" content="#0B1430">
+<meta property="og:title" content="Learn Online Skills. Earn ₹20,000 – ₹25,000 Every Month.">
+<meta property="og:description" content="Online work for Housewives, Job Persons and Students. Register now, limited slots.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap">
+<link rel="preload" as="image" href="assets/sunil.webp" type="image/webp">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2475337253238553');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2475337253238553&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+:root{
+  --bg:#0B1430; --bg2:#101D40; --panel:#14244D; --panel2:#1B2F63;
+  --gold:#D9B56B; --gold2:#F3DDA5; --gold3:#B98E3F; --cream:#F7F1E3;
+  --muted:#AEBAD6; --line:rgba(217,181,107,.30); --green:#12A150; --green2:#0E8A43; --err:#FF7A7A;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:'Montserrat','Segoe UI',system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select{font-family:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
+.sec{padding-block:56px}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+h1,h2,h3{margin:0}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.hl{font-style:italic;font-weight:900;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{display:flex;flex-direction:column;gap:10px;max-width:680px;margin-bottom:30px}
+.head p{margin:0;color:var(--muted);font-size:16px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;font-weight:800;font-size:16px;border:0;cursor:pointer;transition:transform .15s ease,filter .15s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--gold3));color:#0B1430;box-shadow:0 10px 28px rgba(217,181,107,.28)}
+
+/* motion */
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(18,161,80,.55)}100%{box-shadow:0 0 0 16px rgba(18,161,80,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06);opacity:1}100%{transform:scale(1);opacity:1}}
+.floaty{animation:floaty 3.6s ease-in-out infinite}
+.bob{animation:bob 2.2s ease-in-out infinite}
+.d1{animation-delay:-.7s}.d2{animation-delay:-1.4s}.d3{animation-delay:-2.1s}.d4{animation-delay:-2.8s}
+.js .rv{transform:translateY(26px);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{transform:none}
+
+/* floating chat popup */
+.chat{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:12px;background:var(--cream);color:#0B1430;border-radius:999px;padding:9px 20px 9px 9px;box-shadow:0 16px 44px rgba(0,0,0,.45);border:2px solid var(--gold)}
+.chat .ic{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;animation:pulse 1.8s ease-out infinite}
+.chat small{display:block;color:#9A6A12;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.chat b{font-size:14px;font-weight:800}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(11,20,48,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand i{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#0B1430;display:flex;align-items:center;justify-content:center;font-weight:900;font-style:normal;font-size:15px}
+.brand b{display:block;font-size:16px;font-weight:800;line-height:1.15}
+.brand span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.nav .btn{min-height:42px;padding:0 22px;font-size:14px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(700px 420px at 85% 10%,rgba(217,181,107,.16),transparent 65%),radial-gradient(600px 400px at 0% 100%,rgba(70,110,230,.20),transparent 65%),linear-gradient(160deg,#0B1430,#12224C 60%,#0E1A3A);padding-block:44px 50px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:34px 40px}
+.hero .txt{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.hello{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.nm{font-size:clamp(26px,3.2vw,36px);font-weight:900;font-style:italic;line-height:1.1;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent;width:max-content;max-width:100%}
+.rule{width:60px;height:3px;border-radius:2px;background:var(--gold)}
+h1{font-size:clamp(30px,4.4vw,52px);font-weight:800;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+.lead{margin:0;color:#DCE4F7;font-size:17px;max-width:540px}
+.lead b{color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{padding:7px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(217,181,107,.08);font-size:13px;font-weight:600;color:var(--gold2)}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.cta-row small{color:var(--muted);font-size:13px;max-width:230px;line-height:1.45}
+
+/* orbit (round photo + popups) */
+.orbit{position:relative;flex:0 1 430px;width:min(100%,430px);aspect-ratio:1;margin-inline:auto}
+.orbit .ring{position:absolute;inset:11%;border-radius:50%;border:2px dashed rgba(217,181,107,.55);animation:spin 50s linear infinite}
+.orbit .photo{position:absolute;inset:17%;border-radius:50%;overflow:hidden;border:4px solid var(--gold);box-shadow:0 0 0 8px rgba(217,181,107,.14),0 24px 60px rgba(0,0,0,.5);background:var(--panel)}
+.orbit .photo img{display:block;width:100%;height:100%;object-fit:cover}
+.pop{position:absolute;z-index:3;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--gold);border-radius:14px;padding:8px 12px;font-size:12px;font-weight:700;line-height:1.25;color:var(--cream);box-shadow:0 12px 28px rgba(0,0,0,.45);max-width:36%;text-align:center}
+.pop b{display:block;color:var(--gold2);font-size:17px;font-weight:900;font-style:italic;line-height:1.1}
+.pop i{font-style:normal;color:var(--gold)}
+.p-name{bottom:17%;margin-bottom:-22px;inset-inline:0;margin-inline:auto;width:max-content;max-width:86%;background:linear-gradient(135deg,var(--gold2),var(--gold) 55%,var(--gold3));color:#0B1430;border:0;font-weight:900;font-style:italic;font-size:18px;padding:10px 20px;border-radius:16px}
+.s1{left:-2%;top:38%}.s2{right:-2%;top:38%;max-width:34%}
+
+/* big strip */
+.strip .wrap{display:flex;flex-wrap:wrap;gap:20px}
+.big{flex:1 1 320px;min-width:0;border-radius:22px;padding:26px 28px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);background:linear-gradient(160deg,var(--panel2),var(--panel));box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.big small{color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.big strong{font-size:clamp(34px,5.4vw,60px);font-weight:900;font-style:italic;line-height:1.05;letter-spacing:-.02em;background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.big p{margin:0;color:#DCE4F7;font-size:15px}
+
+/* who */
+.who{display:flex;flex-wrap:wrap;gap:18px}
+.card{flex:1 1 250px;min-width:0;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1.5px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;text-align:left;color:inherit;cursor:pointer;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;font:inherit}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 44px rgba(0,0,0,.4)}
+.card.on{border-color:var(--gold)}
+.ico{width:50px;height:50px;border-radius:14px;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#0B1430;display:flex;align-items:center;justify-content:center}
+.card h3{font-size:20px;font-weight:800}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card em{margin-top:auto;font-style:normal;color:var(--gold);font-weight:800;font-size:14px}
+
+/* steps (wide) */
+.steps{display:flex;flex-direction:column;gap:14px}
+.step{display:flex;align-items:center;gap:20px;background:linear-gradient(90deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px 24px}
+.step .n{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold3));color:#0B1430;font-weight:900;font-size:21px;display:flex;align-items:center;justify-content:center}
+.step.g .n{background:var(--green);color:#fff}
+.step h3{font-size:19px;font-weight:800}
+.step p{margin:2px 0 0;color:var(--muted);font-size:14px}
+
+/* videos */
+.vids{background:linear-gradient(180deg,#0E1A3A,#12224C)}
+.vids .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:30px 44px}
+.vtxt{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.vtxt p{margin:0;color:#DCE4F7;font-size:16px;max-width:460px}
+.vcar{flex:1 1 420px;min-width:0;position:relative}
+.vtrack{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 6px 22px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.vtrack::-webkit-scrollbar{display:none}
+.vcard{flex:0 0 min(70%,230px);scroll-snap-align:center;display:flex;flex-direction:column;gap:10px;text-align:center}
+.vbtn{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:pointer;background:#000;border:3px solid var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.vbtn img{display:block;width:100%;height:100%;object-fit:cover}
+.vbtn .pl{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:rgba(11,20,48,.78);border:2px solid var(--gold);color:var(--gold2);display:flex;align-items:center;justify-content:center;transition:transform .2s ease}
+.vbtn:hover .pl{transform:scale(1.12)}
+.vcard b{font-size:18px;font-weight:800}
+.stars{color:var(--gold);font-size:18px;letter-spacing:3px;line-height:1}
+.varrows{display:flex;justify-content:center;gap:12px;margin-top:2px}
+.varrows button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;color:var(--gold2);font-size:20px;cursor:pointer}
+.varrows button:hover{background:rgba(217,181,107,.15)}
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:18px}
+.modal[hidden]{display:none}
+.mback{position:absolute;inset:0;border:0;background:rgba(4,8,22,.88);cursor:pointer;width:100%}
+.mbox{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;animation:pop .35s ease both;max-width:100%}
+.mbox video{display:block;max-height:76vh;max-width:min(92vw,420px);width:auto;border-radius:18px;border:3px solid var(--gold);background:#000}
+.mcap{display:flex;align-items:center;gap:12px;font-weight:800}
+.mx{position:absolute;top:-14px;right:-6px;z-index:2;width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);background:#0B1430;color:var(--gold2);font-size:22px;cursor:pointer}
+.mf{margin:0;color:var(--gold2);font-size:14px;text-align:center;max-width:300px}
+
+/* register */
+.reg{background:radial-gradient(700px 460px at 90% 0%,rgba(217,181,107,.14),transparent 65%),linear-gradient(160deg,#0B1430,#12224C)}
+.reg .wrap{display:flex;flex-wrap:wrap;align-items:flex-start;gap:30px 44px}
+.rtxt{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px;padding-top:6px}
+.rtxt p{margin:0;color:#DCE4F7;font-size:16px;max-width:420px}
+.ticks{display:flex;flex-direction:column;gap:10px;font-weight:600;font-size:15px}
+.ticks div{display:flex;align-items:center;gap:10px}
+.ticks svg{flex:0 0 auto;color:var(--gold)}
+.form{flex:1 1 460px;min-width:0;max-width:640px;margin-inline:auto;background:#fff;color:#0B1430;border-radius:22px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.slots{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;background:#FFF4D6;border:1.5px solid #D9A93A;border-radius:12px;padding:9px 14px}
+.slots b{display:block;color:#8A5A00;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.slots span.t{font-variant-numeric:tabular-nums;font-size:26px;font-weight:900;line-height:1}
+.slots small{color:#5C3A00;font-size:12px;font-weight:500}
+.form h3{font-size:22px;font-weight:800}
+.prog{display:flex;flex-direction:column;gap:6px}
+.prog div.l{display:flex;justify-content:space-between;color:#4A5F8F;font-size:12px;font-weight:600}
+.bar{height:7px;border-radius:999px;background:#E3EAF8;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold3),var(--gold));border-radius:999px;transition:width .3s ease}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{display:flex;flex-direction:column;gap:5px;min-width:0}
+.fld>label,.fld>.lb{font-size:13px;font-weight:700;color:#0B1F5C}
+.fld input,.fld select{width:100%;height:46px;padding:0 12px;border:1.5px solid #C9D4EE;border-radius:10px;font-size:15px;color:#0B1F5C;background:#F7F9FF}
+.fld input:focus,.fld select:focus,.pw:focus-within{outline:none;border-color:#B98E3F;box-shadow:0 0 0 4px rgba(217,181,107,.28)}
+.pw{display:flex;border:1.5px solid #C9D4EE;border-radius:10px;overflow:hidden;background:#F7F9FF}
+.pw i{flex:0 0 auto;display:flex;align-items:center;padding:0 11px;background:#E8EEFB;font-style:normal;font-weight:700;font-size:14px;border-right:1.5px solid #C9D4EE}
+.pw input{border:0;border-radius:0;height:43px;background:transparent;flex:1 1 auto;min-width:0}
+.fld.ok input,.fld.ok select,.fld.ok .pw{border-color:#12A150}
+.fld.bad input,.fld.bad select,.fld.bad .pw{border-color:#D32F2F}
+.er{color:#C62828;font-size:12px;font-weight:600;min-height:0}
+.er:empty{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid #C9D4EE;background:#fff;color:#0B1F5C;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.chips button:hover{border-color:#B98E3F}
+.chips button[aria-pressed="true"]{background:#0B1430;border-color:#0B1430;color:var(--gold2)}
+.fld.bad .chips button{border-color:#E57373}
+.go{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 20px;border-radius:14px;background:var(--green2);color:#fff;font-weight:800;font-size:16px;text-align:center;box-shadow:0 12px 28px rgba(14,138,67,.4);transition:transform .15s ease,filter .15s ease}
+.go:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.note{margin:0;color:#4A5F8F;font-size:12px;line-height:1.5}
+.sent{background:#E6F6EC;border:1.5px solid #0E8A43;border-radius:10px;padding:11px 14px;color:#0B5A2E;font-size:13px;font-weight:600}
+.sent[hidden]{display:none}
+
+footer{background:#070D20;padding-block:30px 40px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-direction:column;gap:16px}
+.frow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+footer small{color:var(--muted);font-size:12px;max-width:700px}
+
+@media (max-width:640px){
+  .sec{padding-block:42px}
+  .g2{grid-template-columns:1fr}
+  .form{padding:18px 16px 20px}
+  .orbit{width:min(100%,360px)}
+  .pop{font-size:10.5px;padding:6px 9px;border-radius:12px}
+  .pop b{font-size:14px}
+  .p-name{font-size:15px;padding:8px 14px}
+  .s1{left:0}.s2{right:0}
+  .chat b{font-size:13px}
+  .nav .btn{padding:0 16px}
+  .step{padding:14px 16px;gap:14px}
+  .step .n{width:44px;height:44px;font-size:18px}
+  .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .floaty,.bob,.ring,.chat .ic,.orbit .ring,.mbox{animation:none}
+  .js .rv{transform:none;transition:none}
+  .btn,.card,.go{transition:none}
+}
+</style>
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+
+<a class="chat bob" href="#register" aria-label="Register and connect on WhatsApp">
+  <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg></span>
+  <span><small>Limited Slots</small><b>Register and Connect</b></span>
+</a>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="brand"><i>SP</i><div><b>Sunil Prajapati</b><span>Online Work Mentor</span></div></div>
+    <a class="btn btn-gold" href="#register">Register Now</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <div class="hello">Welcome, I am</div>
+      <div class="nm">Mr. Sunil Prajapati</div>
+      <div class="rule"></div>
+      <h1>Learn Online Skills. Earn <span class="hl">₹20,000 – ₹25,000</span> Every Month.</h1>
+      <p class="lead">I provide <b>Online Work</b> to Housewives, Job Persons and Students. I teach you <b>Online Digital Skills</b> and help you earn <b>₹20,000 to ₹25,000</b> per month.</p>
+      <div class="pills"><span>Housewives</span><span>Job Persons</span><span>Students</span></div>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#register">Register Now</a>
+        <small>Limited Slots. The form takes only 1 minute.</small>
+      </div>
+    </div>
+
+    <div class="orbit" aria-label="Mr. Sunil Prajapati">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="photo"><img src="assets/sunil.webp" width="560" height="560" alt="Mr. Sunil Prajapati working on his laptop" fetchpriority="high"></div>
+      <div class="pop s1 floaty d3"><b>1+ Year</b>Experience</div>
+      <div class="pop s2 floaty d4"><b>100+</b>Students and Housewives</div>
+      <div class="pop p-name floaty d1">Mr. Sunil Prajapati</div>
+    </div>
+  </div>
+</section>
+
+<section class="strip sec" style="padding-block:34px 10px">
+  <div class="wrap">
+    <div class="big rv"><small>Monthly income goal</small><strong>₹20,000 – ₹25,000</strong><p>Learn Online Digital Skills step by step and work from home. Income depends on your effort, time and consistency.</p></div>
+    <div class="big rv"><small>We are with you</small><strong>24/7 Support</strong><p>Professional guidelines and personal help from Mr. Sunil Prajapati on WhatsApp, all day and all night.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="who">
+  <div class="wrap">
+    <div class="head rv"><div class="eyebrow">Choose your path</div><h2>Made for <span class="hl">Housewives, Job Persons and Students</span></h2><p>Tap your card to select it in the form.</p></div>
+    <div class="who">
+      <button type="button" class="card rv" data-role="Housewife"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg></span><h3>Housewives</h3><p>Work from home on your own time and build your own monthly income.</p><em>Join as Housewife →</em></button>
+      <button type="button" class="card rv" data-role="Job Person"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M3 13h18"/></svg></span><h3>Job Persons</h3><p>Add a second income after office hours without leaving your job.</p><em>Join as Job Person →</em></button>
+      <button type="button" class="card rv" data-role="Student"><span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg></span><h3>Students</h3><p>Learn skills that pay while you study and earn your own pocket money.</p><em>Join as Student →</em></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:10px">
+  <div class="wrap">
+    <div class="head rv"><div class="eyebrow">How it works</div><h2>Start in <span class="hl">3 simple steps</span></h2></div>
+    <div class="steps">
+      <div class="step rv"><span class="n">1</span><div><h3>Fill the Form</h3><p>Share your name, WhatsApp number, age, city, education and the best time to talk to you.</p></div></div>
+      <div class="step g rv"><span class="n">2</span><div><h3>Connect on WhatsApp</h3><p>Your details open in WhatsApp, ready to send to Mr. Sunil Prajapati.</p></div></div>
+      <div class="step rv"><span class="n">3</span><div><h3>Learn and Start Earning</h3><p>Learn Online Digital Skills step by step with professional guidelines and 24/7 support.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="vids sec" id="videos">
+  <div class="wrap">
+    <div class="vtxt rv">
+      <div class="eyebrow">Video feedback</div>
+      <h2>Hear it from our <span class="hl">students</span></h2>
+      <p>Tap a video to watch the feedback in their own words. Then fill the form and start your own Online Work journey.</p>
+      <div><a class="btn btn-gold" href="#register">I want to join too</a></div>
+    </div>
+    <div class="vcar rv">
+      <div class="vtrack" id="vtrack">
+        <article class="vcard floaty">
+          <button type="button" class="vbtn" data-src="assets/rose.mp4" data-name="Rose" aria-label="Play feedback video from Rose">
+            <img src="assets/rose-poster.jpg" width="320" height="570" loading="lazy" alt="">
+            <span class="pl"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+          <b>Rose</b><span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        </article>
+        <article class="vcard floaty d2">
+          <button type="button" class="vbtn" data-src="assets/khushi.mp4" data-name="Khushi" aria-label="Play feedback video from Khushi">
+            <img src="assets/khushi-poster.jpg" width="320" height="569" loading="lazy" alt="">
+            <span class="pl"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+          <b>Khushi</b><span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        </article>
+      </div>
+      <div class="varrows"><button type="button" id="vprev" aria-label="Previous video">‹</button><button type="button" id="vnext" aria-label="Next video">›</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="reg sec" id="register" style="scroll-margin-top:60px">
+  <div class="wrap">
+    <div class="rtxt rv">
+      <div class="eyebrow">Register now</div>
+      <h2>Start your <span class="hl">Online Work</span> journey today</h2>
+      <p>Fill all the details. Only completed forms reach Mr. Sunil Prajapati on WhatsApp, so he can talk to people who are serious about learning.</p>
+      <div class="ticks">
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Work from home</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Learn Online Digital Skills step by step</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Goal of ₹20,000 – ₹25,000 per month</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>24/7 support</div>
+      </div>
+    </div>
+
+    <form class="form rv" id="lead" novalidate>
+      <div class="slots">
+        <div><b>Limited Slots</b><small>Register before the timer ends.</small></div>
+        <span class="t" id="timer" aria-live="off">05:00</span>
+      </div>
+      <h3>Fill Your Details</h3>
+      <div class="prog"><div class="l"><span id="plabel">0 of 11 details completed</span><span>All fields are required</span></div><div class="bar"><i id="pbar"></i></div></div>
+
+      <div class="g2">
+        <div class="fld" data-k="name"><label for="f-name">Full Name</label><input id="f-name" type="text" autocomplete="name" placeholder="First and last name"><div class="er" id="e-name"></div></div>
+        <div class="fld" data-k="phone"><label for="f-phone">WhatsApp Number (Active)</label><div class="pw"><i>+91</i><input id="f-phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" placeholder="10 digit number"></div><div class="er" id="e-phone"></div></div>
+      </div>
+      <div class="g2">
+        <div class="fld" data-k="age"><label for="f-age">Age</label><select id="f-age"><option value="">Select age</option></select><div class="er" id="e-age"></div></div>
+        <div class="fld" data-k="gender"><span class="lb">Gender</span><div class="chips" data-chip="gender" role="group" aria-label="Gender"><button type="button" aria-pressed="false">Male</button><button type="button" aria-pressed="false">Female</button></div><div class="er" id="e-gender"></div></div>
+      </div>
+      <div class="g2">
+        <div class="fld" data-k="city"><label for="f-city">City</label><input id="f-city" type="text" autocomplete="address-level2" placeholder="Your city"><div class="er" id="e-city"></div></div>
+        <div class="fld" data-k="state"><label for="f-state">State</label><select id="f-state"><option value="">Select state</option></select><div class="er" id="e-state"></div></div>
+      </div>
+      <div class="g2">
+        <div class="fld" data-k="edu"><label for="f-edu">Education</label><select id="f-edu"><option value="">Select education</option></select><div class="er" id="e-edu"></div></div>
+        <div class="fld" data-k="skill"><label for="f-skill">Skill you want to learn</label><select id="f-skill"><option value="">Select a skill</option></select><div class="er" id="e-skill"></div></div>
+      </div>
+      <div class="fld" data-k="role"><span class="lb">I am a</span><div class="chips" data-chip="role" role="group" aria-label="I am a"><button type="button" aria-pressed="false">Housewife</button><button type="button" aria-pressed="false">Job Person</button><button type="button" aria-pressed="false">Student</button></div><div class="er" id="e-role"></div></div>
+      <div class="fld" data-k="time"><span class="lb">Time you can give daily</span><div class="chips" data-chip="time" role="group" aria-label="Daily time"><button type="button" aria-pressed="false">1 – 2 hours</button><button type="button" aria-pressed="false">3 – 4 hours</button><button type="button" aria-pressed="false">5+ hours</button></div><div class="er" id="e-time"></div></div>
+      <div class="fld" data-k="call"><span class="lb">Best time to talk to you</span><div class="chips" data-chip="call" role="group" aria-label="Best time to talk to you"><button type="button" aria-pressed="false">Morning (9 AM – 12 PM)</button><button type="button" aria-pressed="false">Afternoon (12 – 4 PM)</button><button type="button" aria-pressed="false">Evening (4 – 8 PM)</button></div><div class="er" id="e-call"></div></div>
+
+      <a class="go" id="go" href="#register" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span id="golabel">Fill all details to connect on WhatsApp</span></a>
+      <div class="sent" id="sent" hidden>WhatsApp is opening with your details. Tap Send there to complete your registration.</div>
+      <p class="note" id="note">The button opens WhatsApp only after every field is filled correctly. Your details reach Mr. Sunil Prajapati when you tap Send in WhatsApp.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <div class="brand"><i>SP</i><div><b>Mr. Sunil Prajapati</b><span style="display:block">Online Work Mentor</span></div></div>
+      <a class="btn btn-gold" href="#register" style="min-height:44px">Register Now</a>
+    </div>
+    <small>Income depends on your effort, time and consistency. Results are not guaranteed.</small>
+  </div>
+</footer>
+
+<div class="modal" id="vm" hidden>
+  <button type="button" class="mback" data-close aria-label="Close video"></button>
+  <div class="mbox" role="dialog" aria-modal="true" aria-label="Feedback video">
+    <button type="button" class="mx" data-close aria-label="Close">×</button>
+    <video id="mv" controls playsinline preload="none"></video>
+    <div class="mcap"><span id="mn"></span><span class="stars">★★★★★</span></div>
+    <p class="mf" id="mf" hidden>This video could not load. Please check your internet and try again.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  /* Meta Pixel helpers (never break the page if the pixel is blocked) */
+  function track(ev,data,custom){try{if(window.fbq){custom?fbq('trackCustom',ev,data||{}):fbq('track',ev,data||{});}}catch(e){}}
+
+  /* reveal on scroll */
+  var rv=$$('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
+    rv.forEach(function(n){io.observe(n)});
+  }else{rv.forEach(function(n){n.classList.add('in')})}
+
+  /* countdown */
+  var left=300,tm=$('#timer');
+  function pad(n){return n<10?'0'+n:''+n}
+  setInterval(function(){left=left<=1?300:left-1;if(tm)tm.textContent=pad(Math.floor(left/60))+':'+pad(left%60)},1000);
+
+  /* options */
+  function fill(id,arr){var el=$(id);arr.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o)})}
+  var ages=[];for(var a=16;a<=65;a++)ages.push(String(a));
+  fill('#f-age',ages);
+  fill('#f-state',['Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chhattisgarh','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Manipur','Meghalaya','Mizoram','Nagaland','Odisha','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura','Uttar Pradesh','Uttarakhand','West Bengal','Andaman and Nicobar Islands','Chandigarh','Dadra and Nagar Haveli and Daman and Diu','Delhi','Jammu and Kashmir','Ladakh','Lakshadweep','Puducherry']);
+  fill('#f-edu',['Below 10th','10th Pass','12th Pass','Diploma','Graduate','Post Graduate','Other']);
+  fill('#f-skill',['Social Media Marketing','Video Editing','Graphic Designing','Content Writing','Data Entry','Freelancing','Affiliate Marketing','Not sure yet, guide me']);
+
+  /* form */
+  var S={name:'',phone:'',age:'',gender:'',city:'',state:'',edu:'',skill:'',role:'',time:'',call:''};
+  var KEYS=['name','phone','age','gender','city','state','edu','skill','role','time','call'];
+  var tried=false,started=false,fired=false;
+  var go=$('#go'),lab=$('#golabel');
+
+  function normPhone(r){var d=String(r||'').replace(/[^0-9]/g,'');if(d.length===12&&d.indexOf('91')===0)d=d.slice(2);else if(d.length===11&&d.indexOf('0')===0)d=d.slice(1);return d}
+  function check(){
+    var e={};
+    var nm=S.name.trim().replace(/\s+/g,' ');
+    if(!(nm.length>=5&&/^[\p{L}\p{M}][\p{L}\p{M}.'-]*( [\p{L}\p{M}][\p{L}\p{M}.'-]*)+$/u.test(nm)))e.name='Please enter your full name (first and last name).';
+    var ph=normPhone(S.phone);
+    if(!(/^[6-9][0-9]{9}$/.test(ph)&&!/^([0-9])\1{9}$/.test(ph)))e.phone='Please enter a valid 10 digit WhatsApp number.';
+    if(!S.age)e.age='Please select your age.';
+    if(!S.gender)e.gender='Please select your gender.';
+    var c=S.city.trim();
+    if(!(c.length>=2&&/^[\p{L}\p{M}][\p{L}\p{M} .'-]*$/u.test(c)))e.city='Please enter your city.';
+    if(!S.state)e.state='Please select your state.';
+    if(!S.edu)e.edu='Please select your education.';
+    if(!S.skill)e.skill='Please select a skill.';
+    if(!S.role)e.role='Please choose one option.';
+    if(!S.time)e.time='Please choose your daily time.';
+    if(!S.call)e.call='Please choose the best time to talk to you.';
+    return {e:e,name:nm,phone:ph,city:c};
+  }
+  function waLink(r){
+    var L=['Hello Sunil ji, I want to join your Online Work program.','',
+      'Full Name: '+r.name,'WhatsApp Number: +91 '+r.phone,'Age: '+S.age,'Gender: '+S.gender,'City: '+r.city,'State: '+S.state,
+      'Education: '+S.edu,'Skill I want to learn: '+S.skill,'I am a: '+S.role,'Daily time: '+S.time,'Best time to talk: '+S.call];
+    return 'https://wa.me/'+'91'+'7400714933'+'?text='+encodeURIComponent(L.join('\n'));
+  }
+  function render(){
+    var r=check(),done=KEYS.filter(function(k){return !r.e[k]}).length,ready=done===KEYS.length;
+    $('#plabel').textContent=done+' of '+KEYS.length+' details completed';
+    $('#pbar').style.width=Math.round(done/KEYS.length*100)+'%';
+    KEYS.forEach(function(k){
+      var box=$('.fld[data-k="'+k+'"]'),er=$('#e-'+k);
+      var has=!!S[k];
+      box.classList.toggle('bad',tried&&!!r.e[k]);
+      box.classList.toggle('ok',!r.e[k]&&has);
+      er.textContent=(tried&&r.e[k])?r.e[k]:'';
+    });
+    go.setAttribute('href',ready?waLink(r):'#register');
+    go.setAttribute('target',ready?'_blank':'_self');
+    lab.textContent=ready?'Connect on WhatsApp: Send My Details':'Fill all details to connect on WhatsApp';
+    return {r:r,ready:ready};
+  }
+  function touched(){if(!started){started=true;track('FormStart',{content_name:'Registration form'},true)}}
+  var ids={name:'#f-name',phone:'#f-phone',age:'#f-age',city:'#f-city',state:'#f-state',edu:'#f-edu',skill:'#f-skill'};
+  Object.keys(ids).forEach(function(k){
+    var el=$(ids[k]);
+    el.addEventListener('input',function(){touched();S[k]=el.value;$('#sent').hidden=true;render()});
+    el.addEventListener('change',function(){S[k]=el.value;render()});
+  });
+  $$('.chips').forEach(function(g){
+    var k=g.getAttribute('data-chip');
+    $$('button',g).forEach(function(b){
+      b.addEventListener('click',function(){touched();var v=b.textContent;S[k]=S[k]===v?'':v;syncChips();$('#sent').hidden=true;render()});
+    });
+  });
+  function syncChips(){$$('.chips').forEach(function(g){var k=g.getAttribute('data-chip');$$('button',g).forEach(function(b){b.setAttribute('aria-pressed',S[k]===b.textContent?'true':'false')})})}
+
+  go.addEventListener('click',function(ev){
+    var s=render();
+    if(!s.ready){
+      ev.preventDefault();tried=true;render();
+      var bad=$('.fld.bad');
+      if(bad){bad.scrollIntoView({behavior:'smooth',block:'center'});var inp=$('input,select,button',bad);if(inp&&inp.focus)try{inp.focus({preventScroll:true})}catch(x){}}
+    }else{
+      if(!fired){fired=true;track('Lead',{content_name:'WhatsApp connect',content_category:S.skill,status:'completed'})}
+      $('#sent').hidden=false;
+      setTimeout(function(){fired=false},4000);
+    }
+  });
+  $('#lead').addEventListener('submit',function(e){e.preventDefault();go.click()});
+
+  /* role cards */
+  $$('.card[data-role]').forEach(function(c){
+    c.addEventListener('click',function(){
+      touched();S.role=c.getAttribute('data-role');syncChips();render();
+      $$('.card[data-role]').forEach(function(x){x.classList.toggle('on',x===c)});
+      track('ViewContent',{content_name:'Role: '+S.role});
+      $('#register').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  /* register CTAs */
+  $$('a[href="#register"]').forEach(function(a){a.addEventListener('click',function(){track('InitiateCheckout',{content_name:'Register button'})})});
+
+  /* video carousel + popup */
+  var tr=$('#vtrack');
+  function slide(d){tr.scrollBy({left:d*(tr.firstElementChild.offsetWidth+22),behavior:'smooth'})}
+  $('#vprev').addEventListener('click',function(){slide(-1)});
+  $('#vnext').addEventListener('click',function(){slide(1)});
+
+  var vm=$('#vm'),mv=$('#mv'),mf=$('#mf'),lastBtn=null;
+  function openV(btn){
+    lastBtn=btn;mf.hidden=true;$('#mn').textContent=btn.getAttribute('data-name');
+    vm.hidden=false;document.body.style.overflow='hidden';
+    mv.src=btn.getAttribute('data-src');
+    var p=mv.play();if(p&&p.catch)p.catch(function(){});
+    track('ViewContent',{content_name:'Feedback video: '+btn.getAttribute('data-name'),content_type:'video'});
+    document.addEventListener('keydown',onKey);
+    $('.mx',vm).focus();
+  }
+  function closeV(){
+    vm.hidden=true;document.body.style.overflow='';
+    try{mv.pause()}catch(e){}
+    mv.removeAttribute('src');mv.load();
+    document.removeEventListener('keydown',onKey);
+    if(lastBtn)lastBtn.focus();
+  }
+  function onKey(e){if(e.key==='Escape')closeV()}
+  mv.addEventListener('error',function(){mf.hidden=false});
+  $$('.vbtn').forEach(function(b){b.addEventListener('click',function(){openV(b)})});
+  $$('[data-close]',vm).forEach(function(b){b.addEventListener('click',closeV)});
+
+  render();
+})();
+</script>
+</body>
+</html>
